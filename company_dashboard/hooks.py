@@ -9,7 +9,7 @@ app_license = "mit"
 add_to_apps_screen = [
 	{
 		"name": "company_dashboard",
-		"logo": "/assets/company_dashboard/logo.png",
+		"logo": "/assets/company_dashboard/logo.svg",
 		"title": "Biz Dashboard",
 		"route": "/bizdashboard",
 		"has_permission": "company_dashboard.api.mis.has_dashboard_permission",
